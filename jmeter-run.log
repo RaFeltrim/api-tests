@@ -1,0 +1,67 @@
+2025-12-18 17:31:15,895 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Loading user properties from: user.properties
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Loading system properties from: system.properties
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Setting JMeter property: threads=1
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Setting JMeter property: ramp=1
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Setting JMeter property: iterations=1
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Version 5.6.3
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: java.version=11.0.28
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: java.vm.name=Java HotSpot(TM) 64-Bit Server VM
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: os.name=Windows 11
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: os.arch=amd64
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: os.version=10.0
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: file.encoding=Cp1252
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: java.awt.headless=true
+2025-12-18 17:31:15,911 INFO o.a.j.JMeter: Max memory     =1073741824
+2025-12-18 17:31:15,927 INFO o.a.j.JMeter: Available Processors =8
+2025-12-18 17:31:15,930 INFO o.a.j.JMeter: Default Locale=English (EN)
+2025-12-18 17:31:15,930 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2025-12-18 17:31:15,930 INFO o.a.j.JMeter: JMeterHome=C:\Users\RafaelFeltrim\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3
+2025-12-18 17:31:15,930 INFO o.a.j.JMeter: user.dir  =C:\Users\RafaelFeltrim\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin
+2025-12-18 17:31:15,930 INFO o.a.j.JMeter: PWD       =C:\Users\RafaelFeltrim\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin
+2025-12-18 17:31:15,943 INFO o.a.j.JMeter: IP: 192.168.15.10 Name: 4sys-alp-no1651 FullName: 4sys-alp-no1651
+2025-12-18 17:31:15,959 INFO o.a.j.s.FileServer: Default base='C:\Users\RafaelFeltrim\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\bin'
+2025-12-18 17:31:15,959 INFO o.a.j.s.FileServer: Set new base='C:\Users\RafaelFeltrim\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\examples\api-tests'
+2025-12-18 17:31:16,142 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2025-12-18 17:31:16,170 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2025-12-18 17:31:16,172 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2025-12-18 17:31:16,175 INFO o.a.j.s.SaveService: Loading file: C:\Users\RafaelFeltrim\Downloads\apache-jmeter-5.6.3\apache-jmeter-5.6.3\examples\api-tests\sample_api_test_param.jmx
+2025-12-18 17:31:16,237 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-18 17:31:16,237 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-18 17:31:16,237 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-18 17:31:16,237 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2025-12-18 17:31:16,237 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2025-12-18 17:31:16,237 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2025-12-18 17:31:16,266 INFO o.a.j.JMeter: Creating summariser <summary>
+2025-12-18 17:31:16,280 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2025-12-18 17:31:16,281 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-18 17:31:16,281 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2025-12-18 17:31:16,296 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2025-12-18 17:31:16,296 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2025-12-18 17:31:16,611 INFO o.a.j.JMeter: Running test (1766089876610)
+2025-12-18 17:31:16,632 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Thread Group - param
+2025-12-18 17:31:16,632 INFO o.a.j.e.StandardJMeterEngine: Starting 1 threads for group Thread Group - param.
+2025-12-18 17:31:16,632 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2025-12-18 17:31:16,633 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=1 ramp-up=1 delayedStart=false
+2025-12-18 17:31:16,641 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2025-12-18 17:31:16,641 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2025-12-18 17:31:16,724 INFO o.a.j.t.JMeterThread: Thread started: Thread Group - param 1-1
+2025-12-18 17:31:16,728 INFO o.a.j.s.FileServer: Stored: expected_status.csv
+2025-12-18 17:31:16,764 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = 4sys-alp-no1651
+2025-12-18 17:31:16,781 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2025-12-18 17:31:16,787 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2025-12-18 17:31:16,787 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2025-12-18 17:31:16,787 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2025-12-18 17:31:16,787 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2025-12-18 17:31:17,029 INFO o.a.j.p.h.s.h.LazyLayeredConnectionSocketFactory: Setting up HTTPS TrustAll Socket Factory
+2025-12-18 17:31:17,029 INFO o.a.j.u.JsseSSLManager: Using default SSL protocol: TLS
+2025-12-18 17:31:17,029 INFO o.a.j.u.JsseSSLManager: SSL session context: per-thread
+2025-12-18 17:31:17,363 INFO o.a.j.u.SSLManager: JmeterKeyStore Location:  type JKS
+2025-12-18 17:31:17,368 INFO o.a.j.u.SSLManager: KeyStore created OK
+2025-12-18 17:31:17,368 WARN o.a.j.u.SSLManager: Keystore file not found, loading empty keystore
+2025-12-18 17:31:19,612 INFO o.a.j.t.JMeterThread: Thread is done: Thread Group - param 1-1
+2025-12-18 17:31:19,612 INFO o.a.j.t.JMeterThread: Thread finished: Thread Group - param 1-1
+2025-12-18 17:31:19,612 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2025-12-18 17:31:19,612 INFO o.a.j.s.FileServer: Close: expected_status.csv
+2025-12-18 17:31:19,628 INFO o.a.j.r.Summariser: summary =      1 in 00:00:03 =    0.3/s Avg:  2726 Min:  2726 Max:  2726 Err:     0 (0.00%)

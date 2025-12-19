@@ -1,0 +1,10 @@
+/status/200,200,false
+/status/201,201,false
+/status/204,204,false
+/status/301,301,false
+/status/302,302,false
+/status/400,400,false
+/status/401,401,false
+/status/403,403,false
+/status/404,404,false
+/status/500,500,false

@@ -1,0 +1,12 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1766084923756,31621,HTTP 100,Non HTTP response code: java.net.SocketTimeoutException,No HTTP response: Non HTTP response code: java.net.SocketTimeoutException,Thread Group - codes 1-1,text,false,Test failed: code expected to contain /100/,3123,0,1,1,https://httpbin.org/status/100,0,0,1160
+1766084956187,1043,HTTP 200,200,OK,Thread Group - codes 1-1,text,true,,236,124,1,1,https://httpbin.org/status/200,1037,0,502
+1766084957265,158,HTTP 201,201,CREATED,Thread Group - codes 1-1,text,true,,241,124,1,1,https://httpbin.org/status/201,158,0,0
+1766084957444,1514,HTTP 204,204,NO CONTENT,Thread Group - codes 1-1,text,true,,225,124,1,1,https://httpbin.org/status/204,0,0,0
+1766084958978,348,HTTP 301,301,MOVED PERMANENTLY,Thread Group - codes 1-1,,true,,234,124,1,1,https://httpbin.org/status/301,348,0,0
+1766084959343,482,HTTP 302,302,FOUND,Thread Group - codes 1-1,,true,,222,124,1,1,https://httpbin.org/status/302,482,0,0
+1766084959842,152,HTTP 400,400,BAD REQUEST,Thread Group - codes 1-1,text,false,,245,124,1,1,https://httpbin.org/status/400,152,0,0
+1766084960010,768,HTTP 401,401,UNAUTHORIZED,Thread Group - codes 1-1,,false,,250,124,1,1,https://httpbin.org/status/401,768,0,0
+1766084960793,155,HTTP 403,403,FORBIDDEN,Thread Group - codes 1-1,text,false,,243,124,1,1,https://httpbin.org/status/403,155,0,0
+1766084960964,363,HTTP 404,404,NOT FOUND,Thread Group - codes 1-1,text,false,,243,124,1,1,https://httpbin.org/status/404,363,0,0
+1766084961341,459,HTTP 500,500,INTERNAL SERVER ERROR,Thread Group - codes 1-1,text,false,,255,124,1,1,https://httpbin.org/status/500,459,0,0

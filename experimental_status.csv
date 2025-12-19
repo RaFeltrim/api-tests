@@ -1,0 +1,2 @@
+path,expected_status,followRedirects
+/status/100,100,false
